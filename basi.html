@@ -61,6 +61,9 @@ h1,h2,h3{font-family:"Racing Sans One",sans-serif;font-weight:400;font-style:nor
 .si b{color:#58d68d}.no b{color:#ff7b75}
 .due ul{padding-left:18px;color:#dcdce2;font-size:15px}
 .due li{margin-bottom:4px}
+.disegno{background:#0e0e13;border:1px solid #26262f;border-radius:8px;padding:14px;margin:18px 0}
+.disegno svg{display:block;width:100%;height:auto}
+.disegno small{display:block;color:var(--grigio);font-size:13px;margin-top:8px}
 .dove{margin-top:16px;color:var(--grigio);font-size:14px}
 .btn{display:inline-block;font-weight:900;font-style:normal;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--rosso)}
 .btn.pieno{background:var(--rosso);color:#fff}
@@ -87,7 +90,7 @@ footer img{width:34px}
   <div class="wrap">
     <span class="etichetta verde">Gratis</span>
     <h1>Le basi</h1>
-    <p>Tre cose da sapere prima di qualsiasi pista. Il video è un pezzo di una mia lezione vera, sotto te lo spiego con parole semplici.</p>
+    <p>Tre cose da sapere prima di qualsiasi pista. Non sono un professionista, sono un appassionato: qui condivido quello che ho imparato correndo. Il video è un pezzo di una mia lezione vera, sotto te lo spiego con parole semplici.</p>
   </div>
 </div>
 
@@ -108,6 +111,27 @@ footer img{width:34px}
         <div class="citazione">«Freni tutto, inizi a girare lasciando un po' il freno, perché se non lo lasci la macchina continua ad andare dritta.»<small>Michele, in live</small></div>
         <h3>Come si fa</h3>
         <p>Freno forte sul dritto. Inizi a sterzare e intanto rilasci il freno un po' alla volta. Arrivi al punto di corda, la fine del cordolo interno, con il freno quasi a zero. Da lì riapri il gas, gradualmente.</p>
+        <div class="disegno" aria-label="Disegno: quanto freno dal rettilineo al punto di corda">
+          <svg viewBox="0 0 720 260" role="img">
+            <text x="20" y="28" fill="#fff" font-family="Racing Sans One, sans-serif" font-size="20">QUANTO FRENO</text>
+            <line x1="60" y1="210" x2="700" y2="210" stroke="#3a3a44" stroke-width="2"/>
+            <line x1="60" y1="50" x2="60" y2="210" stroke="#3a3a44" stroke-width="2"/>
+            <text x="18" y="66" fill="#a7a7b3" font-size="13">100%</text><text x="30" y="214" fill="#a7a7b3" font-size="13">0</text>
+            <rect x="60" y="215" width="210" height="8" fill="#3a3a44"/><rect x="270" y="215" width="250" height="8" fill="#E10600" opacity=".55"/><rect x="520" y="215" width="180" height="8" fill="#009246" opacity=".7"/>
+            <text x="110" y="245" fill="#a7a7b3" font-size="13">rettilineo</text><text x="320" y="245" fill="#a7a7b3" font-size="13">entri in curva</text><text x="560" y="245" fill="#a7a7b3" font-size="13">esci, gas</text>
+            <path d="M60 210 L140 210 L150 60 L270 60 C350 70 430 150 520 210 L700 210" fill="none" stroke="#E10600" stroke-width="5" stroke-linejoin="round"/>
+            <path d="M270 60 L282 60 L290 210" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="7 6" opacity=".7"/>
+            <path d="M520 210 C580 190 620 120 700 70" fill="none" stroke="#009246" stroke-width="4"/>
+            <line x1="150" y1="40" x2="150" y2="210" stroke="#FFC400" stroke-width="2" stroke-dasharray="4 5"/>
+            <text x="156" y="46" fill="#FFC400" font-size="13" font-weight="900">INIZI A FRENARE</text>
+            <circle cx="520" cy="210" r="7" fill="#fff"/><text x="470" y="196" fill="#fff" font-size="13" font-weight="900">PUNTO DI CORDA</text>
+            <text x="385" y="86" fill="#E10600" font-size="14" font-weight="900">rilasci piano</text>
+            <text x="296" y="160" fill="#fff" font-size="12" opacity=".8">tratteggio = freno staccato di colpo</text>
+            <text x="610" y="96" fill="#009246" font-size="14" font-weight="900">gas</text>
+          </svg>
+          <small>Linea rossa: il freno con il trail braking, forte sul dritto e poi giù piano fino al punto di corda. Tratteggio bianco: freno mollato di colpo, la macchina perde il peso davanti e allarga.</small>
+        </div>
+
         <div class="due">
           <div class="si"><b>Da fare</b><ul><li>Rilasciare il freno piano, in modo continuo</li><li>Portare il rilascio fino al punto di corda</li><li>Se sei all'inizio, frenare un po' prima del più veloce</li></ul></div>
           <div class="no"><b>Da non fare</b><ul><li>Freno da 100 a 0 di colpo, come un interruttore</li><li>Freno a fondo con lo sterzo tutto girato</li><li>Gas a fondo prima del punto di corda</li></ul></div>
@@ -148,10 +172,31 @@ footer img{width:34px}
         <p>Non si frena a memoria. Per ogni curva scegli una cosa che vedi sempre, uguale a ogni giro: un cartello, la fine del verde, la fine di un muretto, una striscia sull'asfalto, il cordolo. Quando ci arrivi, freni. Sempre lì.</p>
         <div class="citazione">«Appena vedi il verde che finisce inizi a frenare. Sarà sempre quel punto, non cambierà mai.»<small>Michele, dalla lezione sul replay</small></div>
         <p>Se il cartello si confonde con lo sfondo, cerca un'altra cosa vicina che si vede meglio. Il riferimento giusto è quello che riconosci anche in gara, con le macchine davanti.</p>
+        <h3>Il tempismo: il punto è dove inizi, non dove stai già frenando</h3>
+        <p>Il punto di frenata è l'istante in cui il piede tocca il freno. Se guardi un replay e ti segni il posto dove la macchina sta già rallentando, hai preso il punto troppo avanti e arrivi lungo. Il riferimento va visto un attimo prima: quando ci arrivi, freni.</p>
+        <div class="disegno" aria-label="Disegno: il riferimento, il punto di frenata e la curva">
+          <svg viewBox="0 0 720 200" role="img">
+            <rect x="0" y="70" width="720" height="70" fill="#2a2a33"/>
+            <line x1="0" y1="105" x2="720" y2="105" stroke="#fff" stroke-width="2" stroke-dasharray="18 14" opacity=".35"/>
+            <path d="M600 70 Q700 70 700 0" fill="none" stroke="#2a2a33" stroke-width="70"/>
+            <rect x="40" y="88" width="56" height="30" rx="6" fill="#E10600"/><rect x="84" y="92" width="10" height="22" fill="#fff" opacity=".8"/>
+            <text x="30" y="166" fill="#a7a7b3" font-size="13">la tua auto</text>
+            <line x1="250" y1="40" x2="250" y2="70" stroke="#ccc" stroke-width="4"/><rect x="230" y="18" width="40" height="26" fill="#fff" stroke="#333" stroke-width="2"/><text x="244" y="37" fill="#111" font-size="18" font-weight="900">3</text>
+            <text x="200" y="166" fill="#fff" font-size="13" font-weight="900">1. VEDI IL RIFERIMENTO</text>
+            <line x1="300" y1="70" x2="300" y2="140" stroke="#E10600" stroke-width="5"/>
+            <text x="300" y="190" fill="#E10600" font-size="13" font-weight="900" text-anchor="middle">2. QUI INIZI A FRENARE</text>
+            <rect x="300" y="146" width="250" height="6" fill="#E10600" opacity=".5"/>
+            <text x="425" y="166" fill="#a7a7b3" font-size="13" text-anchor="middle">stai frenando</text>
+            <line x1="550" y1="70" x2="550" y2="140" stroke="#fff" stroke-width="2" stroke-dasharray="5 5" opacity=".6"/>
+            <text x="560" y="190" fill="#a7a7b3" font-size="13">qui è già tardi</text>
+            <text x="612" y="34" fill="#fff" font-size="13" font-weight="900">3. CURVA</text>
+          </svg>
+          <small>Nelle lezioni pista per pista è fatto così: la lezione si ferma sul riferimento mezzo secondo prima, poi la linea rossa arriva sotto la macchina esattamente quando parte il freno.</small>
+        </div>
         <h3>Come lo trovi</h3>
         <p>Apri il replay di uno dei più veloci, fermalo quando si accende la spia dell'ABS o si vedono le luci dei freni: lì sta frenando. Guarda cosa c'è a bordo pista in quel punto. Poi, all'inizio, freni un filo prima di lui.</p>
         <div class="due">
-          <div class="si"><b>Da fare</b><ul><li>Un riferimento per ogni curva</li><li>Riferimenti che si vedono anche in gara</li><li>Frenare un po' prima del più veloce, poi avvicinarsi</li></ul></div>
+          <div class="si"><b>Da fare</b><ul><li>Un riferimento per ogni curva</li><li>Segnarti dove parte il freno, non dove stai già frenando</li><li>Riferimenti che si vedono anche in gara</li><li>Frenare un po' prima del più veloce, poi avvicinarsi</li></ul></div>
           <div class="no"><b>Da non fare</b><ul><li>Andare a sensazione</li><li>Cambiare punto a ogni giro</li><li>Copiare subito il punto del primo al mondo</li></ul></div>
         </div>
         <p class="dove">Nelle lezioni pista per pista ogni staccata ha il suo riferimento e una linea rossa sull'asfalto.</p>
@@ -163,7 +208,7 @@ footer img{width:34px}
       <h2>Mettile in pratica su una pista vera</h2>
       <p>Le basi servono su tutte le piste. Le lezioni pista per pista ti fanno vedere dove si frena, curva per curva. Il resto arriva nell'Experience, un pezzo alla volta.</p>
       <div class="bottoni">
-        <a class="btn pieno" href="index.html#piste">Le lezioni per pista</a>
+        <a class="btn pieno" href="index.html#lista">Avvisami quando apre</a><a class="btn vuoto" href="index.html#piste">Le lezioni per pista</a>
         <a class="btn vuoto" href="https://www.youtube.com/@ErMike87_GT7?sub_confirmation=1" target="_blank" rel="noopener">Iscriviti al canale</a>
       </div>
     </div>

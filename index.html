@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ErMike87 Experience · GT7 Driving Experience · Lezioni di guida Gran Turismo 7 in italiano</title>
+<meta name="description" content="Lezioni di guida Gran Turismo 7 in italiano: il giro completo, poi ogni staccata con il cartello, la linea di frenata e i pedali. Gr.3 e Gr.4, pista per pista.">
+<style>
+@font-face{font-family:"Racing Sans One";src:url("fonts/RacingSansOne-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Titillium Web";font-weight:900;src:url("fonts/TitilliumWeb-Black.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Titillium Web";font-weight:700;font-style:italic;src:url("fonts/TitilliumWeb-BoldItalic.ttf") format("truetype");font-display:swap}
+:root{--nero:#07070A;--antracite:#121218;--card:#17171f;--rosso:#E10600;--giallo:#FFC400;--verde:#009246;--rosso-it:#CE2B37;--testo:#f2f2f4;--grigio:#a7a7b3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--nero);color:var(--testo);font-family:"Titillium Web",system-ui,sans-serif;font-weight:700;font-style:italic;line-height:1.5}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.tricolore{height:4px;background:linear-gradient(90deg,var(--verde) 0 33.3%,#fff 33.3% 66.6%,var(--rosso-it) 66.6%)}
+.bozza{background:#2a0b0b;color:#ffb4b0;text-align:center;font-size:13px;padding:6px 10px;letter-spacing:.04em}
+h1,h2,h3{font-family:"Racing Sans One",sans-serif;font-weight:400;font-style:normal;letter-spacing:.01em;line-height:1.1}
+.etichetta{display:inline-block;font-weight:900;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--rosso);color:#fff;padding:4px 10px;border-radius:3px}
+.etichetta.gialla{background:var(--giallo);color:#000}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.marchio{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marchio img{width:44px;height:44px}
+.marchio span{font-family:"Racing Sans One";font-size:22px;font-style:normal}
+.marchio b{color:var(--rosso);font-weight:400}
+.top nav a{font-weight:900;font-style:normal;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--grigio);margin-left:18px}
+.top nav a:hover{color:#fff}
+
+/* hero con il video vero di una staccata */
+.hero{position:relative;overflow:hidden;background:#000;min-height:560px;display:flex;align-items:center}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,10,.95) 0%,rgba(7,7,10,.72) 50%,rgba(7,7,10,.15) 100%),linear-gradient(0deg,var(--nero) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:1;padding-top:60px;padding-bottom:70px;width:100%}
+.hero h1{font-size:clamp(40px,6.4vw,74px);margin:16px 0 18px;max-width:780px}
+.hero h1 em{font-style:normal;color:var(--rosso)}
+.hero p.lead{font-size:clamp(17px,2vw,21px);color:#dcdce2;max-width:600px}
+.bottoni{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:900;font-style:normal;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--rosso);cursor:pointer}
+.btn.pieno{background:var(--rosso);color:#fff}
+.btn.vuoto{color:#fff;background:rgba(0,0,0,.35)}
+.btn:hover{filter:brightness(1.12)}
+.numeri{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+.numeri div{border-left:3px solid var(--rosso);padding-left:12px}
+.numeri b{display:block;font-family:"Racing Sans One";font-weight:400;font-style:normal;font-size:34px;line-height:1}
+.numeri span{color:var(--grigio);font-size:14px}
+
+section{padding:70px 0}
+section h2{font-size:clamp(30px,4vw,46px);margin:10px 0 12px}
+section .intro{color:var(--grigio);max-width:720px;font-size:18px}
+
+/* come è fatta una lezione */
+.passi{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.passo{background:var(--card);border-radius:8px;overflow:hidden}
+.passo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.passo div{padding:16px 18px 20px}
+.passo .n{font-family:"Racing Sans One";font-style:normal;color:var(--rosso);font-size:30px;line-height:1}
+.passo h3{font-size:22px;margin:6px 0 6px}
+.passo p{color:var(--grigio);font-size:15px}
+
+/* lezioni */
+.lezioni{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:30px}
+.lezione{background:var(--card);border-radius:6px;overflow:hidden;text-decoration:none;display:block;transition:transform .15s;position:relative}
+a.lezione:hover{transform:translateY(-3px)}
+.lezione img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.lezione div{padding:12px 14px 16px}
+.lezione h3{font-size:20px}
+.lezione p{color:var(--grigio);font-size:14px}
+.lezione .tag{font-size:11px;font-weight:900;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--giallo)}
+.lezione.arrivo img{filter:grayscale(.6) brightness(.6)}
+.lezione.arrivo .tag{color:#9bd3ff}
+.cat{position:absolute;top:8px;right:8px;background:var(--rosso);color:#fff;font-weight:900;font-style:normal;font-size:12px;padding:2px 8px;border-radius:3px;letter-spacing:.05em}
+.cat.dv{background:#3a3a44}
+.nota{margin-top:18px;color:var(--grigio);font-size:14px}
+
+/* pacchetto */
+.pacchetto{background:linear-gradient(180deg,var(--nero),#140405 60%,var(--nero))}
+.box{background:var(--card);border:1px solid #2c2c36;border-radius:10px;padding:34px;margin-top:30px;position:relative}
+.box .pr{position:absolute;top:-13px;left:28px}
+.voci{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin-top:8px}
+.voce{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid #26262f}
+.voce .ic{flex:0 0 36px;height:36px;border-radius:50%;background:#000;border:2px solid var(--rosso);display:flex;align-items:center;justify-content:center;font-family:"Racing Sans One";font-style:normal;color:var(--rosso)}
+.voce h3{font-size:20px}
+.voce p{color:var(--grigio);font-size:15px}
+.voce .stato{display:inline-block;margin-top:4px;font-size:11px;font-weight:900;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--giallo)}
+.voce .stato.ok{color:#58d68d}
+
+/* chi */
+.chi{background:var(--antracite)}
+.chi .wrap{display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center}
+.chi img{width:200px}
+.chi p{font-size:18px;color:#dcdce2;margin-top:10px;max-width:700px}
+.chi .rating{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:#000;border:2px solid var(--rosso);border-radius:30px;padding:6px 16px;font-weight:900;font-style:normal;letter-spacing:.06em}
+.chi .rating b{color:var(--giallo);font-size:20px}
+
+/* lista */
+.lista{text-align:center}
+.box-lista{background:var(--card);border:1px solid #2c2c36;border-radius:8px;padding:30px;max-width:640px;margin:30px auto 0;text-align:left}
+.box-lista form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.box-lista input{flex:1;min-width:200px;background:#0d0d12;border:1px solid #33333d;color:#777;padding:13px 14px;border-radius:4px;font:inherit;font-style:normal}
+.box-lista button{background:#3a3a44;color:#9a9aa5;border:0;padding:13px 22px;border-radius:4px;font-weight:900;font-style:normal;letter-spacing:.08em;text-transform:uppercase;cursor:not-allowed}
+.box-lista small{display:block;margin-top:12px;color:var(--grigio);font-size:13px}
+.lista .bottoni{justify-content:center}
+
+footer{padding:34px 0 40px;color:#777784;font-size:13px}
+footer .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer img{width:34px}
+
+@media (max-width:900px){.passi{grid-template-columns:1fr}.voci{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .top nav{display:none}
+  .hero{min-height:620px}
+  .hero::after{background:linear-gradient(0deg,var(--nero) 5%,rgba(7,7,10,.78) 60%,rgba(7,7,10,.45) 100%)}
+  .chi .wrap{grid-template-columns:1fr;gap:16px}
+  .chi img{width:120px}
+  section{padding:50px 0}
+  .box{padding:26px 18px}
+  .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.hero video{display:none}}
+</style>
+</head>
+<body>
+
+<div class="tricolore"></div>
+
+<header class="wrap top">
+  <a class="marchio" href="#"><img src="img/logo_e87.png" alt="Logo E87"><span>ErMike<b>87</b> Experience</span></a>
+  <nav><a href="#lezione">La lezione</a><a href="#piste">Le piste</a><a href="#pacchetto">Il pacchetto</a><a href="#chi">Chi sono</a></nav>
+</header>
+
+<section class="hero" style="padding:0">
+  <video autoplay muted loop playsinline poster="img/hero_poster.jpg" aria-hidden="true">
+    <source src="img/hero_staccata.mp4" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <span class="etichetta">GT7 Driving Experience · in italiano</span>
+    <h1>Il giro completo. <em>Poi ogni staccata.</em></h1>
+    <p class="lead">Il cartello dove freni, la linea rossa sull'asfalto e i pedali in primo piano. Presi dai miei giri veri su Gran Turismo 7, pista per pista, Gr.3 e Gr.4.</p>
+    <div class="bottoni">
+      <a class="btn pieno" href="https://www.youtube.com/playlist?list=PLJ9H0dFS4N6E" target="_blank" rel="noopener">Guarda le lezioni</a>
+      <a class="btn vuoto" href="#pacchetto">Il pacchetto completo</a>
+    </div>
+    <div class="numeri">
+      <div><b>15</b><span>piste con la lezione</span></div>
+      <div><b>Gr.3 · Gr.4</b><span>indicata su ogni lezione</span></div>
+      <div><b>3 passi</b><span>giro, staccate, pedali</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="lezione">
+  <div class="wrap">
+    <span class="etichetta">Come è fatta una lezione</span>
+    <h2>Guardi, capisci, la rifai</h2>
+    <p class="intro">Si capisce anche senza audio e senza parole, ovunque tu sia nel mondo.</p>
+    <div class="passi">
+      <div class="passo"><img src="img/step_giro.jpg" alt="Il giro completo a velocità vera" loading="lazy"><div><div class="n">1</div><h3>Il giro completo</h3><p>Prima tutto il giro, a velocità vera, dal via al traguardo con il tempo letto a schermo.</p></div></div>
+      <div class="passo"><img src="img/step_staccata.jpg" alt="Il cartello e la linea rossa di frenata" loading="lazy"><div><div class="n">2</div><h3>Ogni staccata</h3><p>Il cartello, il cordolo o l'ombra da guardare, e la linea rossa dove si frena. La mappa ti dice dove sei.</p></div></div>
+      <div class="passo"><img src="img/step_pedali.jpg" alt="Lo zoom sui pedali: freno e acceleratore" loading="lazy"><div><div class="n">3</div><h3>I pedali in primo piano</h3><p>Lo zoom su freno e acceleratore: vedi quanto freni, quanto rilasci e quando riapri il gas.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="piste" style="padding-top:20px">
+  <div class="wrap">
+    <span class="etichetta">Le piste</span>
+    <h2>15 piste. Altre in arrivo.</h2>
+    <p class="intro">Ogni lezione dice la categoria: con una Gr.4 si frena un po' prima che con una Gr.3.</p>
+    <div class="lezioni">
+      <a class="lezione" href="https://youtu.be/zC2cE-EQKhI" target="_blank" rel="noopener"><img src="img/MONZA.jpg" alt="Lezione Monza" loading="lazy"><div><span class="tag">Online</span><h3>Monza</h3><p>Frenate e traiettorie curva per curva</p></div></a>
+      <a class="lezione" href="https://youtu.be/u3KD240X35M" target="_blank" rel="noopener"><img src="img/DRAGON_TRAIL.jpg" alt="Lezione Dragon Trail Seaside" loading="lazy"><div><span class="tag">Online</span><h3>Dragon Trail Seaside</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/_sD-Eoy_mMc" target="_blank" rel="noopener"><img src="img/KYOTO.jpg" alt="Lezione Kyoto Driving Park" loading="lazy"><div><span class="tag">Online</span><h3>Kyoto Driving Park</h3><p>Punti di frenata e riferimenti</p></div></a>
+      <a class="lezione" href="https://youtu.be/-F7oCF0ex64" target="_blank" rel="noopener"><img src="img/SPA.jpg" alt="Lezione Spa-Francorchamps" loading="lazy"><div><span class="tag">Online</span><h3>Spa-Francorchamps</h3><p>Punti di frenata e riferimenti</p></div></a>
+      <a class="lezione" href="https://youtu.be/zboW23ENUCc" target="_blank" rel="noopener"><img src="img/LAGUNA_SECA.jpg" alt="Lezione Laguna Seca" loading="lazy"><div><span class="tag">Online</span><h3>Laguna Seca</h3><p>Staccata per staccata</p></div></a>
+      <a class="lezione" href="https://youtu.be/BrPKpN8wZmE" target="_blank" rel="noopener"><img src="img/DEEP_FOREST.jpg" alt="Lezione Deep Forest Raceway" loading="lazy"><div><span class="tag">Online</span><h3>Deep Forest Raceway</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/8LnyGeyUGFg" target="_blank" rel="noopener"><img src="img/DRAGON_TRAIL_GIARDINI.jpg" alt="Lezione Dragon Trail Giardini" loading="lazy"><div><span class="tag">Online</span><h3>Dragon Trail Giardini</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/RE-NT1HOsDs" target="_blank" rel="noopener"><img src="img/WATKINS_GLEN.jpg" alt="Lezione Watkins Glen" loading="lazy"><div><span class="tag">Online</span><h3>Watkins Glen</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/6KG7z0OxY-M" target="_blank" rel="noopener"><img src="img/YAS_MARINA.jpg" alt="Lezione Yas Marina" loading="lazy"><div><span class="tag">Online</span><h3>Yas Marina</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/ZOqPdXroCUE" target="_blank" rel="noopener"><img src="img/DAYTONA.jpg" alt="Lezione Daytona Road Course" loading="lazy"><div><span class="tag">Online</span><h3>Daytona Road Course</h3><p>Punti di frenata e marce</p></div></a>
+      <a class="lezione" href="https://youtu.be/Ncb0B493FFk" target="_blank" rel="noopener"><img src="img/LAGO_MAGGIORE_REVERSE.jpg" alt="Lezione Lago Maggiore Reverse" loading="lazy"><div><span class="tag">Online</span><h3>Lago Maggiore Reverse</h3><p>Punti di frenata e marce</p></div></a>
+      <div class="lezione arrivo"><img src="img/INTERLAGOS.jpg" alt="Lezione Interlagos" loading="lazy"><div><span class="tag">In arrivo</span><h3>Interlagos</h3><p>Il giro e le staccate</p></div></div>
+      <div class="lezione arrivo"><img src="img/SARDEGNA.jpg" alt="Lezione Sardegna" loading="lazy"><div><span class="tag">In arrivo · formato nuovo</span><h3>Sardegna</h3><p>Giro completo, poi le 7 staccate</p></div></div>
+      <div class="lezione arrivo"><img src="img/GRAND_VALLEY_REVERSE.jpg" alt="Lezione Grand Valley Reverse" loading="lazy"><div><span class="tag">In arrivo · formato nuovo</span><h3>Grand Valley Reverse</h3><p>Giro completo, poi le 7 staccate</p></div></div>
+      <div class="lezione arrivo"><img src="img/ROAD_ATLANTA.jpg" alt="Lezione Road Atlanta" loading="lazy"><div><span class="tag">In arrivo · formato nuovo</span><h3>Road Atlanta</h3><p>Giro completo, poi le 6 staccate</p></div></div>
+    </div>
+    <p class="nota">Quando esce un aggiornamento di GT7 o una pista nuova, le lezioni si aggiornano.</p>
+  </div>
+</section>
+
+<section id="pacchetto" class="pacchetto">
+  <div class="wrap">
+    <span class="etichetta">ErMike87 Experience</span>
+    <h2>Il pacchetto completo</h2>
+    <p class="intro">Su YouTube trovi gratis le basi e un assaggio di ogni pista. Nell'Experience c'è tutto nel dettaglio: ogni pista, ogni staccata, il corso completo, in ordine e in un posto solo. Lo apro quando è fatto bene.</p>
+    <div class="box">
+      <span class="etichetta gialla pr">Presto disponibile</span>
+      <div class="voci">
+        <div class="voce"><div class="ic">1</div><div><h3>Tutte le lezioni pista</h3><p>Il giro completo e ogni staccata, con cartello, linea di frenata, pedali e mappa.</p><span class="stato ok">15 piste pronte</span></div></div>
+        <div class="voce"><div class="ic">2</div><div><h3>Il corso a temi</h3><p>Cordoli, limiti della pista, frenata, traiettorie, partenza, sorpasso pulito, gomme e box.</p><span class="stato">In preparazione</span></div></div>
+        <div class="voce"><div class="ic">3</div><div><h3>I tracciati con i riferimenti</h3><p>Per ogni pista la mappa con le staccate numerate e il riferimento da guardare.</p><span class="stato">In preparazione</span></div></div>
+        <div class="voce"><div class="ic">4</div><div><h3>Gr.3 e Gr.4</h3><p>Ogni lezione dice con che categoria e che auto è stata fatta.</p><span class="stato ok">Già su ogni lezione</span></div></div>
+        <div class="voce"><div class="ic">5</div><div><h3>Le gare vere</h3><p>Battaglie, ultimi giri, sorpassi: come si mette in pratica in gara.</p><span class="stato ok">Sul canale</span></div></div>
+        <div class="voce"><div class="ic">6</div><div><h3>Nuove piste e aggiornamenti</h3><p>Le lezioni crescono con il gioco e con le gare.</p><span class="stato">Sempre in corso</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="chi" class="chi">
+  <div class="wrap">
+    <img src="img/logo_e87.png" alt="ErMike87">
+    <div>
+      <span class="etichetta">Chi sono</span>
+      <h2>Michele, in pista ErMike87</h2>
+      <p>Corro le Daily Race di Gran Turismo 7 e le porto in live sul canale. Le lezioni nascono da lì: dai miei giri, da quello che ripeto in live e da quello che ho imparato in pista.</p>
+      <div class="rating">Rating pilota <b>DR A+</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="lista" class="lista">
+  <div class="wrap">
+    <span class="etichetta">Non perderti l'apertura</span>
+    <h2>Presto disponibile</h2>
+    <p class="intro" style="margin:0 auto">Intanto le lezioni sono gratis su YouTube. Iscriviti al canale e attiva la campanella: l'apertura la annuncio lì.</p>
+    <div class="bottoni" style="margin-top:22px">
+      <a class="btn pieno" href="https://www.youtube.com/@ErMike87_GT7?sub_confirmation=1" target="_blank" rel="noopener">Iscriviti al canale</a>
+      <a class="btn vuoto" href="https://www.youtube.com/playlist?list=PLJ9H0dFS4N6E" target="_blank" rel="noopener">Le lezioni gratis</a>
+    </div>
+    <div class="box-lista">
+      <p>Lista d'attesa via email: in arrivo.</p>
+      <form onsubmit="return false" aria-disabled="true">
+        <input type="email" placeholder="La tua email (non ancora attivo)" disabled aria-label="Email, campo non attivo">
+        <button type="button" disabled>In arrivo</button>
+      </form>
+      <small>Questo modulo per ora non invia e non salva niente.</small>
+    </div>
+  </div>
+</section>
+
+<div class="tricolore"></div>
+<footer>
+  <div class="wrap">
+    <img src="img/logo_e87.png" alt="">
+    <span>ErMike87 Experience · GT7 Driving Experience in italiano</span>
+    <span>Pagina non ufficiale. Gran Turismo è un marchio di Sony Interactive Entertainment.</span>
+  </div>
+</footer>
+
+</body>
+</html>

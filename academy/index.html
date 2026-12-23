@@ -45,7 +45,7 @@ const cor=D.moduli.flatMap(m=>m.l.map(l=>({...l,id:'c-'+l.n.replace('.','-')})))
 const q=a=>a.filter(x=>F.has(x.id)).length,ok=id=>F.has(id)?' ok':'';
 const vid=(v,i)=>`<video controls playsinline preload="none" poster="img/${i}" src="v/${v}"></video>`;
 const fatta=id=>`<button class="b${F.has(id)?' v':''}" data-f="${id}">${F.has(id)?'Fatta: togli il segno':'Segna come fatta'}</button>`;
-const LK='../#prendi',lk=x=>x?`<small style="color:var(--giallo)">Nell'Academy</small>`:'';
+const LK='../#prendi',lk=x=>x?`<small style="color:var(--giallo)">Esce nel 2027</small>`:'';
 const kb=(b,i)=>`<a class="k${ok(b.id)}" href="${b.x?LK:'#'+b.id}"><img src="img/${b.i}" alt="" loading="lazy"><div><h3>${i+1}. ${b.n}</h3><p>${b.s}</p>${lk(b.x)}</div></a>`;
 const kp=p=>`<a class="k${ok('p-'+p.id)}" href="#pista-${p.id}"><img src="img/${p.i}" alt="" loading="lazy"><span class="t">${p.c}</span><div><h3>${p.n}</h3><p>Il mio giro: ${p.t} · ${p.z.length} frenate</p></div></a>`;
 const T=[...new Set(D.piste.map(p=>p.n))].map(n=>({n,p:D.piste.filter(p=>p.n===n)})).sort((a,b)=>/reverse/i.test(a.n)-/reverse/i.test(b.n));
@@ -56,7 +56,7 @@ const prog=(h,t,a)=>`<a href="#${h}"><b>${q(a)}/${a.length}</b>${t}<div class="b
 const pi=()=>D.piste.map(p=>({...p,id:'p-'+p.id}));
 const V={
 home:()=>`<div class="hero"><div class="w"><h1>Impara dove frenare, pista per pista</h1><p>Prima le basi, poi le piste, poi la gara. Tutto preso dai miei giri veri in Gran Turismo 7.</p><div class="r"><a class="b" href="#basi">Parti dalle basi</a><a class="b v" href="#piste">Scegli una pista</a></div></div></div>
-<div class="w"><section id="scegli"><h2>Scegli la pista</h2><p class="s">Tocca un tracciato e parte la lezione.</p>${kq()}</section>${D.anteprima?`<section><h2>Tutta l'Academy</h2><p class="s">Kyoto e le prime due basi sono gratis. Il resto si apre con 20 €, una volta sola.</p><a class="b" href="${LK}">Entra nell'Academy</a></section>`:''}<section ${D.anteprima?'hidden':''}><h2>A che punto sei</h2><p class="s">Segna le lezioni fatte: restano salvate su questo dispositivo.</p><div class="p">${prog('basi','Basi',D.basi)}${prog('piste','Piste',pi())}${prog('corso','Corso',cor)}</div></section>
+<div class="w"><section id="scegli"><h2>Scegli la pista</h2><p class="s">Tocca un tracciato e parte la lezione.</p>${kq()}</section>${D.anteprima?`<section><h2>Tutta l'Academy</h2><p class="s">Kyoto e le prime due basi sono gratis. Il resto esce nel 2027: se ti interessa, lascia la tua email.</p><a class="b" href="${LK}">Rimani aggiornato</a></section>`:''}<section ${D.anteprima?'hidden':''}><h2>A che punto sei</h2><p class="s">Segna le lezioni fatte: restano salvate su questo dispositivo.</p><div class="p">${prog('basi','Basi',D.basi)}${prog('piste','Piste',pi())}${prog('corso','Corso',cor)}</div></section>
 <section><h2>Le basi</h2><p class="s">Una domanda alla volta, mezzo minuto a video.</p><div class="gr">${D.basi.slice(0,4).map(kb).join('')}</div></section>
 
 <section><h2>Il corso</h2><p class="s">Sei moduli da leggere con calma, coi disegni.</p><div class="gr">${D.moduli.map(km).join('')}</div></section></div>`,

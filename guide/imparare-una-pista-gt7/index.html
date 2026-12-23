@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Come imparare una pista nuova in GT7 | ErMike87</title><meta name="description" content="Un metodo semplice per imparare i circuiti di Gran Turismo 7: il replay dei più veloci, un settore alla volta e i riferimenti."><link rel="canonical" href="https://ermike87.it/guide/imparare-una-pista-gt7/">
+<meta property="og:title" content="Come imparare una pista nuova in GT7"><meta property="og:description" content="Un metodo semplice per imparare i circuiti di Gran Turismo 7: il replay dei più veloci, un settore alla volta e i riferimenti."><meta property="og:image" content="https://ermike87.it/img/hero_poster.jpg"><link rel="icon" href="/img/logo_e87.png"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Come imparare una pista nuova in GT7", "description": "Un metodo semplice per imparare i circuiti di Gran Turismo 7: il replay dei più veloci, un settore alla volta e i riferimenti.", "inLanguage": "it", "datePublished": "2026-12-23", "author": {"@type": "Person", "name": "ErMike87"}, "mainEntityOfPage": "https://ermike87.it/guide/imparare-una-pista-gt7/"}</script>
+<style>
+@font-face{font-family:"Racing Sans One";src:url("/fonts/RacingSansOne-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Titillium Web";font-weight:900;src:url("/fonts/TitilliumWeb-Black.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"Titillium Web";font-weight:700;font-style:italic;src:url("/fonts/TitilliumWeb-BoldItalic.ttf") format("truetype");font-display:swap}
+:root{--nero:#07070A;--antracite:#121218;--card:#17171f;--rosso:#E10600;--giallo:#FFC400;--verde:#009246;--rosso-it:#CE2B37;--testo:#f2f2f4;--grigio:#a7a7b3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--nero);color:var(--testo);font-family:"Titillium Web",system-ui,sans-serif;font-weight:700;font-style:italic;line-height:1.5}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.tricolore{height:4px;background:linear-gradient(90deg,var(--verde) 0 33.3%,#fff 33.3% 66.6%,var(--rosso-it) 66.6%)}
+.bozza{background:#2a0b0b;color:#ffb4b0;text-align:center;font-size:13px;padding:6px 10px;letter-spacing:.04em}
+h1,h2,h3{font-family:"Racing Sans One",sans-serif;font-weight:400;font-style:normal;letter-spacing:.01em;line-height:1.1}
+.etichetta{display:inline-block;font-weight:900;font-style:normal;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--rosso);color:#fff;padding:4px 10px;border-radius:3px}
+.etichetta.gialla{background:var(--giallo);color:#000}
+
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.marchio{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marchio img{width:44px;height:44px}
+.marchio span{font-family:"Racing Sans One";font-size:22px;font-style:normal}
+.marchio b{color:var(--rosso);font-weight:400}
+.top nav a{font-weight:900;font-style:normal;font-size:13px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--grigio);margin-left:18px}
+.top nav a:hover{color:#fff}
+
+/* hero con il video vero di una staccata */
+.hero{position:relative;overflow:hidden;background:#000;min-height:560px;display:flex;align-items:center}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,10,.95) 0%,rgba(7,7,10,.72) 50%,rgba(7,7,10,.15) 100%),linear-gradient(0deg,var(--nero) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:1;padding-top:60px;padding-bottom:70px;width:100%}
+.hero h1{font-size:clamp(40px,6.4vw,74px);margin:16px 0 18px;max-width:780px}
+.hero h1 em{font-style:normal;color:var(--rosso)}
+.hero p.lead{font-size:clamp(17px,2vw,21px);color:#dcdce2;max-width:600px}
+.bottoni{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font-weight:900;font-style:normal;font-size:15px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--rosso);cursor:pointer}
+.btn.pieno{background:var(--rosso);color:#fff}
+.btn.vuoto{color:#fff;background:rgba(0,0,0,.35)}
+.btn:hover{filter:brightness(1.12)}
+.numeri{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px}
+.numeri div{border-left:3px solid var(--rosso);padding-left:12px}
+.numeri b{display:block;font-family:"Racing Sans One";font-weight:400;font-style:normal;font-size:34px;line-height:1}
+.numeri span{color:var(--grigio);font-size:14px}
+
+section{padding:70px 0}
+section h2{font-size:clamp(30px,4vw,46px);margin:10px 0 12px}
+section .intro{color:var(--grigio);max-width:720px;font-size:18px}
+
+/* come è fatta una lezione */
+.passi{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.passo{background:var(--card);border-radius:8px;overflow:hidden}
+.passo video{display:block;width:100%;background:#000;aspect-ratio:16/9;object-fit:cover}
+.passo div{padding:16px 18px 20px}
+.passo .n{font-family:"Racing Sans One";font-style:normal;color:var(--rosso);font-size:30px;line-height:1}
+.passo h3{font-size:22px;margin:6px 0 6px}
+.passo p{color:var(--grigio);font-size:15px}
+
+/* lezioni */
+.lezioni{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:30px}
+.lezione{background:var(--card);border-radius:6px;overflow:hidden;text-decoration:none;display:block;transition:transform .15s;position:relative}
+a.lezione:hover{transform:translateY(-3px)}
+.lezione img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.lezione div{padding:12px 14px 16px}
+.lezione h3{font-size:20px}
+.lezione p{color:var(--grigio);font-size:14px}
+.lezione .tag{font-size:11px;font-weight:900;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--giallo)}
+.lezione.arrivo img{filter:grayscale(.6) brightness(.6)}
+.lezione.arrivo .tag{color:#9bd3ff}
+.cat{position:absolute;top:8px;right:8px;background:var(--rosso);color:#fff;font-weight:900;font-style:normal;font-size:12px;padding:2px 8px;border-radius:3px;letter-spacing:.05em}
+.cat.dv{background:#3a3a44}
+.nota{margin-top:18px;color:var(--grigio);font-size:14px}
+
+/* pacchetto */
+.pacchetto{background:linear-gradient(180deg,var(--nero),#140405 60%,var(--nero))}
+.box{background:var(--card);border:1px solid #2c2c36;border-radius:10px;padding:34px;margin-top:30px;position:relative}
+.box .pr{position:absolute;top:-13px;left:28px}
+.voci{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin-top:8px}
+.voce{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid #26262f}
+.voce .ic{flex:0 0 36px;height:36px;border-radius:50%;background:#000;border:2px solid var(--rosso);display:flex;align-items:center;justify-content:center;font-family:"Racing Sans One";font-style:normal;color:var(--rosso)}
+.voce h3{font-size:20px}
+.voce p{color:var(--grigio);font-size:15px}
+.voce .stato{display:inline-block;margin-top:4px;font-size:11px;font-weight:900;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--giallo)}
+.voce .stato.ok{color:#58d68d}
+
+/* chi */
+.chi{background:var(--antracite)}
+.chi .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.fatti{list-style:none;padding:0;margin:20px 0 0}.fatti li{padding:10px 0;border-top:1px solid #2c2c36;font-size:18px}.fatti b{color:var(--giallo)}
+.graf{margin:0;background:#0d0d12;border-radius:10px;padding:16px}.graf svg{display:block;width:100%;height:auto}.graf figcaption{color:var(--grigio);font-size:14px;margin-top:8px}
+.quadri{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:26px}.quadri a{background:var(--card);border:2px solid transparent;border-radius:12px;padding:12px 10px 14px;text-align:center;text-decoration:none;color:#fff;display:flex;flex-direction:column;align-items:center;gap:6px}.quadri a:hover{border-color:#fff}.quadri img{width:74%;aspect-ratio:1;object-fit:contain}.quadri b{font:400 17px/1.15 "Racing Sans One"}.quadri small{color:var(--grigio);font-size:13px;margin-top:auto}
+@media(max-width:760px){.chi .wrap{grid-template-columns:1fr!important;gap:24px}.quadri{grid-template-columns:repeat(3,1fr);gap:8px}.quadri a{padding:8px 6px 10px}.quadri b{font-size:14px}}
+.chi img{width:200px}
+.chi p{font-size:18px;color:#dcdce2;margin-top:10px;max-width:700px}
+.chi .rating{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:#000;border:2px solid var(--rosso);border-radius:30px;padding:6px 16px;font-weight:900;font-style:normal;letter-spacing:.06em}
+.chi .rating b{color:var(--giallo);font-size:20px}
+
+/* lista */
+.lista{text-align:center}
+.box-lista{background:var(--card);border:1px solid #2c2c36;border-radius:8px;padding:30px;max-width:640px;margin:30px auto 0;text-align:left}
+.box-lista form{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.box-lista input[type=email]{flex:1;min-width:200px;background:#0d0d12;border:1px solid #33333d;color:#fff;padding:13px 14px;border-radius:4px;font:inherit;font-style:normal}
+.box-lista button{background:var(--rosso);color:#fff;border:0;padding:13px 22px;border-radius:4px;font-weight:900;font-style:normal;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.consenso{display:flex;gap:8px;align-items:flex-start;margin-top:12px;color:var(--grigio);font-size:13px}
+.consenso input{margin-top:4px}
+.box-lista .ok{color:#58d68d;font-size:17px}
+.box-lista small{display:block;margin-top:12px;color:var(--grigio);font-size:13px}
+.lista .bottoni{justify-content:center}
+
+footer{padding:34px 0 40px;color:#777784;font-size:13px}
+footer .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer img{width:34px}
+
+@media (max-width:900px){.passi{grid-template-columns:1fr}.voci{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .top nav{display:none}
+  .hero{min-height:620px}
+  .hero::after{background:linear-gradient(0deg,var(--nero) 5%,rgba(7,7,10,.78) 60%,rgba(7,7,10,.45) 100%)}
+  .chi .wrap{grid-template-columns:1fr;gap:16px}
+  .chi img{width:120px}
+  section{padding:50px 0}
+  .box{padding:26px 18px}
+  .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.hero video{display:none}}
+.art{max-width:760px;margin:0 auto;padding:44px 20px 60px;font-style:normal}.art h1{font-size:clamp(32px,7vw,50px);line-height:1.08;margin:10px 0 14px}.art h2{font-size:26px;margin:32px 0 8px}.art p,.art li{font-size:18px;line-height:1.65;color:#dcdce2;font-style:normal;margin-bottom:12px}.art ul,.art ol{padding-left:22px;margin:8px 0 14px}.art table{width:100%;border-collapse:collapse;margin:16px 0;font-style:normal}.art td,.art th{padding:11px 10px;border-bottom:1px solid #2c2c36;text-align:left;font-size:17px}.art th{color:var(--grigio)}.bri{color:var(--grigio);font-size:14px}.inv{background:var(--card);border-radius:12px;padding:22px;margin-top:36px}.inv p{margin-bottom:16px}.gui{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}.gui a{background:var(--card);border:2px solid transparent;border-radius:12px;padding:18px;text-decoration:none;color:#fff}.gui a:hover{border-color:#fff}.gui b{font:400 21px/1.15 "Racing Sans One";display:block;margin-bottom:8px}.gui span{color:var(--grigio);font-size:15px;font-style:normal}
+.art{max-width:760px;margin:0 auto;padding:44px 20px 60px;font-style:normal}.art h1{font-size:clamp(32px,7vw,50px);line-height:1.08;margin:10px 0 14px}.art h2{font-size:26px;margin:32px 0 8px}.art p,.art li{font-size:18px;line-height:1.65;color:#dcdce2;font-style:italic;font-weight:700;margin-bottom:12px}.art ul,.art ol{padding-left:22px;margin:8px 0 14px}.art table{width:100%;border-collapse:collapse;margin:16px 0;font-style:italic;font-weight:700}.art td,.art th{padding:11px 10px;border-bottom:1px solid #2c2c36;text-align:left;font-size:17px}.art th{color:var(--grigio)}.bri{color:var(--grigio);font-size:14px}.inv{background:var(--card);border-radius:12px;padding:22px;margin-top:36px}.inv p{margin-bottom:16px}.gui{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:24px}.gui a{background:var(--card);border:2px solid transparent;border-radius:12px;padding:18px;text-decoration:none;color:#fff}.gui a:hover{border-color:#fff}.gui b{font:400 21px/1.15 "Racing Sans One";display:block;margin-bottom:8px}.gui span{color:var(--grigio);font-size:15px}
+.gh{border-bottom:1px solid #2c2c36}.gh .wrap{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}.gh .marchio{margin-right:auto}.gh nav{display:flex;gap:18px}.gh nav a{text-decoration:none;color:#dcdce2;font-size:15px;padding:8px 0}</style></head><body><div class="tricolore"></div>
+<header class="gh"><div class="wrap"><a class="marchio" href="/"><img src="/img/logo_e87.png" alt="Logo E87"><span>ErMike<b>87</b> Academy</span></a><nav><a href="/academy/">Lezione gratis</a><a href="/guide/">Guide</a><a href="/#prendi">Academy</a></nav></div></header>
+<article class="art"><p class="bri"><a href="/guide/">Guide</a></p><h1>Come imparare una pista nuova in GT7</h1><p>Pista nuova, venti giri a caso e il tempo non scende. Succede perché provi a impararla tutta insieme.</p>
+<h2>Parti dal replay di chi va forte</h2>
+<p>Vai nella classifica globale, apri il replay di uno dei primi e scegli una visuale che ti fa vedere la pista. Prima di ogni curva mandalo avanti piano e fermalo quando si accende la spia dell&#x27;ABS o si accendono le luci dei freni. Quello è il punto dove inizia a frenare.</p>
+<p>Occhio: conta il primo istante. Se fermi quando la macchina sta già rallentando, ti segni un punto troppo avanti e arrivi lungo.</p>
+<h2>Guarda anche le marce</h2>
+<p>Se lui fa una curva in terza e tu in seconda, qualcosa non torna. Guarda anche se sui rettilinei mette la sesta: a volte no.</p>
+<h2>Un settore alla volta</h2>
+<p>La pista è già divisa in tre settori. Sistema il primo, poi il secondo, poi il terzo. Dentro ogni settore, una curva alla volta: riferimento, punto di corda, uscita.</p>
+<h2>Dopo, metti insieme</h2>
+<p>Il giro buono arriva quando i tre settori vengono bene nello stesso giro. Se all&#x27;ultimo pensi «adesso non devo sbagliare», sbagli. Capita anche a me.</p>
+<ul><li>Trenta giri su una pista nuova sono normali</li><li>All&#x27;inizio non guardare i tempi</li><li>Se usi un fantasma, sceglilo poco più veloce di te</li></ul><div class="inv"><h2 style="margin-top:0">Guardalo in pista</h2><p>La lezione di Kyoto è gratis: il giro intero, poi ogni frenata col suo riferimento.</p><a class="btn pieno" href="/academy/#pista-kyoto-gr3">Guarda la lezione gratis</a></div><h2>Altre guide</h2><div class="gui"><a href="/guide/vincere-daily-race-gt7/"><b>Daily Race in GT7: come portare a casa il risultato</b><span>Partenza, scia, sorpasso e difesa nelle gare quotidiane di Gran Turismo 7: consigli pratici presi da più di mille gare in live.</span></a><a href="/guide/corso-guida-gran-turismo-7/"><b>Corso di guida per Gran Turismo 7: cosa ti serve davvero</b><span>Da dove iniziare per migliorare a Gran Turismo 7: cosa studiare, in che ordine e come capire se una lezione ti serve.</span></a><a href="/guide/come-frenare-gran-turismo-7/"><b>Come frenare in Gran Turismo 7: trova il tuo punto e tienilo</b><span>Come scegliere il punto di frenata in GT7, cosa guardare a bordo pista e perché all&#x27;inizio conviene frenare un po&#x27; prima.</span></a></div></article>
+<div class="tricolore"></div><footer><div class="wrap"><img src="/img/logo_e87.png" alt=""><span>ErMike87 Academy · Gran Turismo 7 in italiano</span><span>Pagina non ufficiale. Gran Turismo è un marchio di Sony Interactive Entertainment.</span></div></footer></body></html>
